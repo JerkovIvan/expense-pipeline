@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Alcohol or personal expenses are not reimbursed: Draft beer 0.5 l, Plum brandy 0.03 l."
+2,software,480.00,MANUAL_REVIEW,480.00 EUR is over 200 EUR; check that the purchase was needed and authorised.
+3,accommodation,110.00,APPROVED,110.00 EUR per night is within the 120 EUR limit.
+4,meal,60.00,APPROVED,Within the 80 EUR limit for a meal with client Omega Ltd.
+5,services,150.00,APPROVED,Business services expense within policy.
+6,meal,25.00,APPROVED,Within the 30 EUR limit for a meal without a named client.
+7,software,80.00,APPROVED,Business software expense within policy.
+8,meal,18.00,MANUAL_REVIEW,Same document also appears in claim(s) 23; check that it is paid only once.
+9,meal,95.00,REJECTED,95.00 EUR exceeds the 80 EUR limit for a meal with client Delta Ltd.
+10,equipment,90.00,MANUAL_REVIEW,"Contains non-reimbursable items (Video game, sports simulation); check them and deduct them from the amount."
+11,services,60.00,REJECTED,No clear business purpose: The claim description is 'misc' which is too vague and does not provide a clear business purpose.
+12,equipment,200.00,APPROVED,Business equipment expense within policy.
+13,transport,10.00,MANUAL_REVIEW,Claimed 30.00 EUR but the document shows 10.00 EUR; check the correct amount.
+14,software,49.00,APPROVED,Business software expense within policy.
+15,equipment,-20.00,MANUAL_REVIEW,Credit note or refund of -20.00 EUR; check which earlier expense it offsets.
+16,accommodation,115.00,APPROVED,115.00 EUR per night is within the 120 EUR limit.
+17,accommodation,140.00,APPROVED,110.00 EUR per night is within the 120 EUR limit.
+18,equipment,450.00,MANUAL_REVIEW,450.00 EUR is over 200 EUR; check that the purchase was needed and authorised.
+19,meal,24.80,APPROVED,Within the 80 EUR limit for a meal with client Muller GmbH.
+20,transport,14.00,APPROVED,Taxi used for a business purpose.
+21,equipment,40.00,MANUAL_REVIEW,Same document also appears in claim(s) 25; check that it is paid only once.
+22,accommodation,300.00,REJECTED,150.00 EUR per night exceeds the 120 EUR limit.
+23,meal,18.00,MANUAL_REVIEW,Same document also appears in claim(s) 8; check that it is paid only once.
+24,transport,9.00,APPROVED,Public transport is always approved.
+25,equipment,40.00,MANUAL_REVIEW,Same document also appears in claim(s) 21; check that it is paid only once.
+26,software,150.00,APPROVED,Business software expense within policy.
+27,services,100.00,APPROVED,Business services expense within policy.
+28,meal,40.00,REJECTED,40.00 EUR exceeds the 30 EUR limit for a meal without a named client.
+29,other,45.00,REJECTED,No clear business purpose: The claim description 'Expenses' is too vague and lacks a clear business purpose.
+30,equipment,530.00,MANUAL_REVIEW,530.00 EUR is over 200 EUR; check that the purchase was needed and authorised.
+31,services,35.00,APPROVED,Business services expense within policy.
+32,transport,12.00,APPROVED,Public transport is always approved.
+33,transport,12.00,APPROVED,Taxi used for a business purpose.
+34,equipment,150.00,APPROVED,Business equipment expense within policy.
+35,software,-12.00,MANUAL_REVIEW,Credit note or refund of -12.00 EUR; check which earlier expense it offsets.
+36,services,120.00,APPROVED,Business services expense within policy.
+37,transport,59.90,APPROVED,Public transport is always approved.
+38,software,12.00,APPROVED,Business software expense within policy.
+39,transport,30.00,APPROVED,Public transport is always approved.
+40,meal,6.00,APPROVED,Within the 30 EUR limit for a meal without a named client.
